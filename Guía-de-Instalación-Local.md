@@ -11,8 +11,8 @@ Esta guía te permite configurar y ejecutar el Front-end en tu máquina de desar
 
 1.  Clona el repositorio e ingresa al directorio:
     ```bash
-    git clone <URL_DEL_REPOSITORIO_FRONTEND>
-    cd genezis-repo-frontend-ecommerce
+    git clone https://github.com/PowerSystem2024/Genezis-Repo-Frontend-Ecommerce
+    cd Genezis-Repo-Frontend-Ecommerce
     ```
 2.  Instala todas las dependencias:
     ```bash
