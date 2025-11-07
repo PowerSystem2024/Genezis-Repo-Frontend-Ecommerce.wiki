@@ -29,11 +29,12 @@ Crea un archivo llamado **`.env`** en la raíz del proyecto para definir la cone
 # URL base de la API del Backend.
 # USA TU URL LOCAL si el backend está en desarrollo (ej: http://localhost:3000/api)
 VITE_API_BASE_URL=[https://genezis-repo-backend-ecommerce-production.up.railway.app/api](https://genezis-repo-backend-ecommerce-production.up.railway.app/api)
-
-Ejecutar el Proyecto:
+```
+### 4. Ejecutar el Proyecto:
 
 Inicia el servidor de desarrollo con Vite:
-
+```bash
 npm run dev
+```
 
 La aplicación estará disponible en la URL que indique Vite (típicamente http://localhost:5173/).
